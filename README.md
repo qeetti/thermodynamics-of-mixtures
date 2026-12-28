@@ -50,7 +50,7 @@ thermodynamics-of-mixtures/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/thermodynamics-of-mixtures.git
+git clone https://github.com/qeetti/thermodynamics-of-mixtures.git
 cd thermodynamics-of-mixtures
 ```
 
